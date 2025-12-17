@@ -193,16 +193,16 @@ Generated overlay images include:
 
 ## 12. Model Performance
 
-All reported performance metrics correspond to the **trained YOLOv8‑Medium model (`best.pt`) included in this repository**. This model is used directly by the pipeline during inference and is the reference model for all showcased results, visualizations, and JSON outputs.
+All reported performance metrics correspond to the **trained YOLOv8-Medium model (`best.pt`) included in this repository**. This model is used directly by the pipeline during inference and is the reference model for all showcased results, visualizations, and JSON outputs.
 
-The model was trained on a composite dataset assembled from multiple open‑source rooftop PV datasets and evaluated on held‑out validation samples representative of diverse roof types and imaging conditions.
+The model was trained on a composite dataset assembled from multiple open-source rooftop PV datasets and evaluated on held-out validation samples representative of diverse roof types and satellite imaging conditions.
 
-| Metric    | Value |
-| --------- | ----- |
-| mAP@50    | 0.915 |
-| Precision | 0.877 |
-| Recall    | 0.837 |
-| F1 Score  | 0.857 |
+| Metric | Value |
+|------|------|
+| **F1 Score** | **0.9153** |
+| Precision | 0.9533 |
+| Recall | 0.8802 |
+| mAP@50 | 0.9251 |
 
 ---
 
