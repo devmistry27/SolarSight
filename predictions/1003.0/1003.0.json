@@ -1,0 +1,17 @@
+{
+    "sample_id": 1003,
+    "lat": 19.071652757114403,
+    "lon": 72.87738459697225,
+    "has_solar": true,
+    "confidence": 0.6454,
+    "pv_area_sqm_est": 733.12,
+    "buffer_radius_sqft": 1200,
+    "qc_status": "VERIFIABLE",
+    "bbox_or_mask": "[[319.25, 324.4], [813.69, 324.4], [813.69, 622.31], [319.25, 622.31], [319.25, 324.4]]",
+    "image_metadata": {
+        "source": "Google Maps Static API",
+        "size": "1024x1024",
+        "meters_per_px": 0.07055,
+        "quality_check": "Good quality"
+    }
+}
